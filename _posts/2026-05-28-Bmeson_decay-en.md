@@ -275,5 +275,5 @@ R. Aaij et al. 2v13840.3002:viXra
 
 This project was possible thanks to the following collaborators:
 
-- **Sigfrido11**  🔗 [GitHub](https://github.com/Sigfrido11)  
+- **Giuseppe Luciano**  🔗 [GitHub](https://github.com/Sigfrido11)  
 - **Dr. Dominik Mitzel** 🔗 [TU Dortmund Profile](https://physik.tu-dortmund.de/en/research/research-focus-particle-physics/dr-dominik-mitzel/)

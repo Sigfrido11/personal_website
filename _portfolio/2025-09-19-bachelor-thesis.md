@@ -11,6 +11,8 @@ locale: it
 lang_ref: bachelor-thesis
 canonical_url: https://sigfrido11.github.io/personal_website/2025/09/19/bachelor-thesis.html
 ---
+
+---
 ## Tesi triennale 
 
 La tesi di laurea triennale è un’indagine sulla possibile esistenza e rilevazione di un ipotetico supernucleo ancora non osservato sperimentalmente, chiamato *c‑deuterone*. Il c‑deuterone è un supernucleo esotico ipotizzato come uno stato
