@@ -17,7 +17,9 @@ position: 4
 
 ## Contact Me
 
-Fill in the form.
+Fill in the form or send me an email at 
+<a href="mailto:giuseppe.luciano03@gmail.com">giuseppe.luciano03@gmail.com</a>.
+
 
 <form id="contact-form" class="contact-form" action="https://formspree.io/f/xaqdpoae" method="POST">
   <label for="contact-name">Name</label>
