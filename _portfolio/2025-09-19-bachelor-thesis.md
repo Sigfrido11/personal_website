@@ -9,6 +9,7 @@ excerpt_separator: <!--more-->
 lang: it
 locale: it
 lang_ref: bachelor-thesis
+description: "Studio teorico e simulativo sulla possibile esistenza del c-deuterone, uno stato legato esotico formato da un barione Λc e un neutrone."
 canonical_url: https://sigfrido11.github.io/personal_website/2025/09/19/bachelor-thesis.html
 ---
 

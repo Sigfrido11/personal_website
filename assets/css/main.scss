@@ -363,3 +363,40 @@ code.sourceCode {
 .image-credit-content a:hover {
   color: #ddd;
 }
+
+/*
+===========================================
+Home Intro
+==========================================
+*/
+.home-intro {
+  box-sizing: border-box;
+  width: min(900px, calc(100% - 2rem));
+  margin: clamp(2rem, 5vw, 4rem) auto;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  color: var(--text);
+  background: var(--background);
+  border: 0px solid var(--border);
+  border-left: 5px solid var(--h3);
+  border-radius: 0px;
+  //box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
+}
+
+.home-intro p {
+  max-width: 65ch;
+  margin: 0 auto;
+  font-size: clamp(1.15rem, 2vw, 1.4rem);
+  line-height: 1.75;
+}
+
+.home-intro a {
+  color: var(--link);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.home-intro a:hover {
+  text-decoration-thickness: 2px;
+}

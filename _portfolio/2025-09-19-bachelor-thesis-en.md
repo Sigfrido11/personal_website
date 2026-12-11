@@ -8,6 +8,7 @@ last_modified: "2025-05-30"
 excerpt_separator: <!--more-->
 lang: en
 locale: en
+description: "Theoretical and simulation-based study of the possible existence of the c-deuteron, an exotic bound state of a Λc baryon and a neutron."
 lang_ref: bachelor-thesis
 ---
 ## Bachelor's Thesis

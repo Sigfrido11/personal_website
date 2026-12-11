@@ -67,6 +67,9 @@
             <div class="caption" data-testid="portfolio-item-caption" title="{{ item.title }}">
                 <div class="caption-content">
                     <h3>{{ item.title }}</h3>
+                    {% if item.description %}
+             <p>{{ item.description | escape }}</p>
+            {% endif %}
                 </div>
             </div>
         </a>

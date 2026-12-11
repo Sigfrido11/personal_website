@@ -9,7 +9,11 @@ tags: [Page]
 lang: en
 lang_ref: portfolio
 ---
+A collection of projects, experiments, and occasional successful attempts at making computers do what I want.
 
+Most of my work revolves around particle physics, data analysis, and machine learning, with a healthy amount of Python, C++, and debugging along the way.
+
+From exploring particle collisions to training algorithms to find needles in enormous datasets, this is where I share some of the things I've built, learned, and occasionally struggled with.
 
 <div class="about-content" markdown="1">
   <div class="post-lang-switch is-en">

@@ -9,6 +9,7 @@ locale: en
 lang: en
 locale: en
 lang_ref: B_presentation
+description: "Recording of a presentation on the B⁰ → K* μ⁺ μ⁻ decay, given at TU Dortmund as part of “Particles meets Astroparticles”."
 youtube_url: "https://www.youtube.com/watch?v=-tgSiqshwXQ"
 canonical_url: https://sigfrido11.github.io/personal_website/2026/05/28/Bmeson_decay-en.html
 ---

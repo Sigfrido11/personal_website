@@ -9,6 +9,11 @@ lang_ref: portfolio
 tags: [Page]
 ---
 
+Una raccolta di progetti, esperimenti e occasionali tentativi riusciti di convincere i computer a fare quello che voglio.
+
+Mi occupo principalmente di fisica delle particelle, analisi dati e machine learning, con una buona dose di Python, C++ e debugging.
+
+Dallo studio delle collisioni tra particelle all'addestramento di algoritmi per trovare un ago in un pagliaio di dati, qui condivido alcuni dei progetti a cui ho lavorato, delle cose che ho imparato e delle sfide che ho affrontato.
 
 <div class="about-content" markdown="1">
   <div class="post-lang-switch">

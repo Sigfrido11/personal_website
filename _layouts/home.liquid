@@ -29,7 +29,25 @@ layout: default
     </div>
 
     {%- assign featured = site.posts | where_exp: "post", "post.tags contains 'passion'" | first -%}
-  
+    
+    <div class="home-intro">
+  {% if page.lang == 'en' %}
+    <p>
+      Hi, I'm Giuseppe, a student in the Master's degree programme in Particle Physics (IMAPP), trying to make sense of the universe one collision at a time (and one debugging session at a time).
+      I created this website to tell you
+      <a href="{{ '/en/about/' | relative_url }}">more about myself</a>
+      and share a selection of my work. Take a look around, and feel free to
+      <a href="{{ '/en/contact/' | relative_url }}">get in touch.</a>!
+    </p>
+  {% else %}
+    <p>
+      Ciao, sono Giuseppe, uno studente del corso di laurea magistrale in Fisica delle particelle (IMAPP) ed il mio sogno è quello di cercare di capire come funziona l'universo, una collisione alla volta (e un bug alla volta).
+      Ho creato questo sito per
+      <a href="{{ '/about/' | relative_url }}">raccontarti qualcosa in più su di me</a>
+      e presentare una selezione dei miei lavori. Fatti un giro e, se ti va, <a href="{{ '/contact/' | relative_url }}">facciamo due chiacchiere.</a>! </p>
+  {% endif %}
+</div>
+
     {% capture _blog %}{% include blog/blog.liquid %}{% endcapture %}
     {{ _blog | split: " " | join: " "}}
 </div>
