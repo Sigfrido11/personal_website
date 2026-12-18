@@ -9,11 +9,11 @@ tags: [Page]
 lang: en
 lang_ref: portfolio
 ---
-A collection of projects, experiments, and occasional successful attempts at making computers do what I want.
+A collection of projects, experiments, and attempts to explore what happens when you mix a bit of code, plenty of curiosity, and a variable amount of caffeine.
 
-Most of my work revolves around particle physics, data analysis, and machine learning, with a healthy amount of Python, C++, and debugging along the way.
+I mainly work in particle physics, data analysis, and machine learning, with a healthy dose of Python, C++, and debugging. Here, I share some of the projects I’ve worked on, the things I’ve learned, and the challenges I’ve tackled.
 
-From exploring particle collisions to training algorithms to find needles in enormous datasets, this is where I share some of the things I've built, learned, and occasionally struggled with.
+It’s worth noting that this site is a work in progress, not a collection of absolute truths. After all, having worked at temperatures well above absolute zero, an increase in entropy, in the form of a few bugs or oversights, was thermodynamically inevitable.
 
 <div class="about-content" markdown="1">
   <div class="post-lang-switch is-en">
